@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏪 Rossmann Sales Forecasting AI Platform
 
 A production-grade AI-powered SaaS application for predicting daily Rossmann store sales using a tuned LightGBM model.
@@ -181,3 +182,7 @@ NEXT_PUBLIC_API_URL=http://localhost:8000/api/v1
 **Backend:** FastAPI · SQLAlchemy (async) · SQLite · Pydantic v2 · LightGBM · Pandas · OpenAI
 
 **Frontend:** Next.js 14 · TypeScript · Tailwind CSS · Framer Motion · Recharts · React Query · Zustand · React Hook Form · Zod
+=======
+# NHA-4-212
+Auto generated repo 212
+>>>>>>> aedbaa26fc6091d5ae0af1adfb4015c6eb729e52
